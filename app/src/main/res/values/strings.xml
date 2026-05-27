@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ATON HI-RES PLAYER</string>
+    <string name="unknown_file">Archivo desconocido</string>
+    <string name="format_unknown">Desconocido</string>
+</resources>
