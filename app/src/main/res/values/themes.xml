@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.AtonHiResPlayer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/gold_premium</item>
+        <item name="colorSecondary">@color/gold_premium</item>
+        <item name="android:statusBarColor">@color/obsidian_black</item>
+        <item name="android:windowBackground">@color/obsidian_black</item>
+        <item name="android:navigationBarColor">@color/obsidian_black</item>
+    </style>
+</resources>
